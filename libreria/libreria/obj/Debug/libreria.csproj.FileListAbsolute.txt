@@ -1,0 +1,6 @@
+D:\semana12 libreria\libreria\libreria\bin\Debug\libreria.dll
+D:\semana12 libreria\libreria\libreria\bin\Debug\libreria.pdb
+D:\semana12 libreria\libreria\libreria\obj\Debug\libreria.csproj.AssemblyReference.cache
+D:\semana12 libreria\libreria\libreria\obj\Debug\libreria.csproj.CoreCompileInputs.cache
+D:\semana12 libreria\libreria\libreria\obj\Debug\libreria.dll
+D:\semana12 libreria\libreria\libreria\obj\Debug\libreria.pdb

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "libreria", "libreria\libreria.csproj", "{EDCFF7E2-C031-40D4-A56F-646E796FCA29}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EDCFF7E2-C031-40D4-A56F-646E796FCA29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDCFF7E2-C031-40D4-A56F-646E796FCA29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDCFF7E2-C031-40D4-A56F-646E796FCA29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDCFF7E2-C031-40D4-A56F-646E796FCA29}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FBAB5E77-E851-4914-8261-9C1B1302A3A1}
+	EndGlobalSection
+EndGlobal
